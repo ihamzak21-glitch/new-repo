@@ -7,6 +7,8 @@ public class t2 {
         linkedList.add("2");
         linkedList.add("3");
         linkedList.add("4");
+        linkedList.addFirst(99);
+        linkedList.addLast(100);
 
         for (int i = 0; i < linkedList.size(); i++) {
             System.out.println(linkedList.get(i));
